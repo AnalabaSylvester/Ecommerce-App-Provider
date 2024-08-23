@@ -13,8 +13,8 @@
 # *.ipr
 # *.iws
 # .idea/
-# lib/firebase_options.dart
-# lib/config/secret_keys.dart
+lib/firebase_options.dart
+lib/config/secret_keys.dart
 # android/app/google-services.json
 
 # # The .vscode folder contains launch configuration and tasks you configure in
@@ -26,12 +26,12 @@
 # **/doc/api/
 # **/ios/Flutter/.last_build_id
 # .dart_tool/
-# .flutter-plugins
-# .flutter-plugins-dependencies
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
 # .packages
 # .pub-cache/
 # .pub/
-# .vscode/
 # build/
 
 # # /secret/
@@ -76,7 +76,6 @@
 .classpath
 .project
 .settings/
-.vscode/
 
 # Flutter repo-specific
 /bin/cache/
@@ -103,7 +102,6 @@ analysis_benchmark.json
 # Flutter/Dart/Pub related
 **/doc/api/
 .dart_tool/
-.vscode/
 .flutter-plugins
 .flutter-plugins-dependencies
 **/generated_plugin_registrant.dart
@@ -207,8 +205,6 @@ app.*.map.json
 doc/api/
 
 # dotenv environment variables file
-.env*
-.env
 
 # Avoid committing generated Javascript files:
 *.dart.js
@@ -634,7 +630,6 @@ DerivedData/
 
 ### -------------------- VisualStudioCode.gitignore  ------------------- ###
 
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -916,3 +911,4 @@ Temporary Items
 
 # Archives         - https://github.com/github/gitignore/blob/main/Global/Archives.gitignore
 # Backup       
+config.bat
